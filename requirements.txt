@@ -1,0 +1,3 @@
+google-genai
+pymongo[srv]
+python-dotenv
